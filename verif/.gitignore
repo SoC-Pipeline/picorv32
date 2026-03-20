@@ -1,0 +1,4 @@
+*.vcd
+*.trace
+*.vvp
+build/
